@@ -1,6 +1,13 @@
-# Image-to-ASCII Documentation
+# Project Korora Space Documentation
 
-Welcome to the Image-to-ASCII project documentation. This project converts images to ASCII art with customizable parameters.
+Welcome to the projectkororā.space documentation.
 
-## Table of Contents
+## Documentation Table of Contents
+
+### General
+
+- [BEGINNER_GUIDE](BEGINNER_GUIDE)
+- [CONTRIBUTING](CONTRIBUTING)
+- [DOCUMENTATION_GUIDELINES](DOCUMENTATION_GUIDELINES)
+- [DEVELOPMENT_PLAN](DEVELOPMENT_PLAN)
 
